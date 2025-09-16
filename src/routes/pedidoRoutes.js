@@ -11,4 +11,7 @@ router.post('/', pedidoController.createPedido);
 // Obtener detalle de pedido por ID
 router.get('/:id', pedidoController.getPedidoById);
 
+// Eliminar pedido por ID
+router.delete('/:id', pedidoController.deletePedido);
+
 module.exports = router;

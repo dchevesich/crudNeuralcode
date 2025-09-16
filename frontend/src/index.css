@@ -1,16 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+  /* Updated color tokens for minimalist restaurant dashboard */
+  --background: #ffffff; /* Pure white background */
+  --foreground: #374151; /* Dark gray for primary text */
+  --card: #ffffff; /* White card backgrounds */
+  --card-foreground: #374151; /* Dark gray card text */
+  --primary: #374151; /* Dark gray for primary elements */
+  --primary-foreground: #ffffff; /* White text on primary */
+  --secondary: #f9fafb; /* Light gray for secondary elements */
+  --secondary-foreground: #374151; /* Dark text on secondary */
+  --muted: #f9fafb; /* Very light gray for muted backgrounds */
+  --muted-foreground: #9ca3af; /* Medium gray for muted text */
+  --accent: #8b5cf6; /* Purple accent for interactive elements */
+  --accent-foreground: #ffffff; /* White text on accent */
+  --destructive: #ef4444; /* Red for destructive actions */
+  --destructive-foreground: #ffffff; /* White text on destructive */
+  --border: #e5e7eb; /* Light gray borders */
+  --input: #f9fafb; /* Very light gray input backgrounds */
+  --ring: #8b5cf6; /* Purple focus ring */
+  --radius: 0.5rem; /* Subtle corner rounding */
+}
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: #111827;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
 }
 
 a {
